@@ -5,11 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- displays site properly based on user's device -->
 
+    <link rel="stylesheet" href="css/style.css" />
+
     <link
       rel="icon"
       type="image/png"
       sizes="32x32"
       href="./assets/images/favicon-32x32.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
     />
 
     <title>Frontend Mentor | Results summary component</title>
@@ -26,14 +35,13 @@
     </style>
   </head>
   <body>
-    Reaction 80 / 100 Memory 92 / 100 Verbal 61 / 100 Visual 72 / 100 Continue
     <main>
       <article class="summary-window">
         <header class="summary-window__header">
           <h1 class="summary-window__title">Your Result</h1>
           <div class="summary-window__score-box">
             <p class="summary-window__score">
-              <span>76</span><br />
+              <strong>76</strong><br />
               of 100
             </p>
           </div>
@@ -46,16 +54,56 @@
         <div class="summary-window__content">
           <h2 class="summary-window__content-title">Summary</h2>
           <ul class="summary-window__score-list">
-            <li class="summary-window__list-item">
+            <li class="summary-window__list-item item-reaction">
               <p class="summary-window__item-name">
-                <img class="summary-window__icon-img" />Reaction
+                <img
+                  class="summary-window__icon-img"
+                  src="assets/images/icon-reaction.svg"
+                  alt="reaction icon"
+                />Reaction
               </p>
               <p class="summary-window__item-score">
                 <strong>80</strong> / 100
               </p>
             </li>
+            <li class="summary-window__list-item item-memory">
+              <p class="summary-window__item-name">
+                <img
+                  class="summary-window__icon-img"
+                  src="assets/images/icon-memory.svg"
+                  alt="reaction icon"
+                />Memory
+              </p>
+              <p class="summary-window__item-score">
+                <strong>92</strong> / 100
+              </p>
+            </li>
+            <li class="summary-window__list-item item-verbal">
+              <p class="summary-window__item-name">
+                <img
+                  class="summary-window__icon-img"
+                  src="assets/images/icon-verbal.svg"
+                  alt="reaction icon"
+                />Verbal
+              </p>
+              <p class="summary-window__item-score">
+                <strong>61</strong> / 100
+              </p>
+            </li>
+            <li class="summary-window__list-item item-visual">
+              <p class="summary-window__item-name">
+                <img
+                  class="summary-window__icon-img"
+                  src="assets/images/icon-visual.svg"
+                  alt="reaction icon"
+                />Visual
+              </p>
+              <p class="summary-window__item-score">
+                <strong>73</strong> / 100
+              </p>
+            </li>
           </ul>
-          <a class="summary-window__btn">Continue</a>
+          <a class="summary-window__btn" href="#">Continue</a>
         </div>
       </article>
 
@@ -63,7 +111,10 @@
         Challenge by
         <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
           >Frontend Mentor</a
-        >. Coded by <a href="#">Your Name Here</a>.
+        >. Coded by
+        <a href="https://www.frontendmentor.io/profile/adilaltynbekov"
+          >Adil Altynbekov | unbroken</a
+        >.
       </div>
     </main>
   </body>
